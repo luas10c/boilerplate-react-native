@@ -1,0 +1,49 @@
+{
+  "name": "myapp",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "react-native start",
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "ios:clear-prebuild-caches": "rm -rf $HOME/Library/Caches/ReactNative",
+    "build-android": "react-native build-android --mode=release",
+    "build-ios": "react-native build-ios",
+    "lint": "eslint . --cache",
+    "test": "node --experimental-vm-modules --no-warnings node_modules/.bin/jest --passWithNoTests"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-native": "0.89.0",
+    "react-native-safe-area-context": "^5.11.1",
+    "react-native-svg": "^15.16.2",
+    "tailwindcss": "^4.3.5",
+    "uniwind": "^1.14.1"
+  },
+  "devDependencies": {
+    "@eslint-react/eslint-plugin": "^5.30.9",
+    "@eslint/js": "^10.0.1",
+    "@jest/globals": "^30.5.2",
+    "@luas10c/oxc-react-native": "^0.1.1",
+    "@luas10c/react-native-svg-transformer": "^0.1.0",
+    "@react-native-community/cli": "21.1.2",
+    "@react-native-community/cli-platform-android": "21.1.2",
+    "@react-native-community/cli-platform-ios": "21.1.2",
+    "@react-native/community-cli-plugin": "^0.89.0",
+    "@react-native/jest-preset": "^0.89.0",
+    "@react-native/metro-config": "0.89.0",
+    "@react-native/typescript-config": "0.89.0",
+    "@stylistic/eslint-plugin": "^6.1.0",
+    "@swc/jest": "^0.2.39",
+    "@testing-library/react-native": "^14.1.1",
+    "@types/jest": "^30.0.0",
+    "@types/react": "^19.3.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "jest": "^30.5.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0"
+  },
+  "license": "MIT"
+}

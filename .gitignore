@@ -1,0 +1,45 @@
+node_modules
+
+coverage
+
+# Android / Gradle
+/android/.gradle
+/android/.kotlin
+/android/.idea
+/android/**/build
+/android/**/.cxx
+/android/**/.externalNativeBuild
+/android/local.properties
+*.iml
+*.hprof
+
+# Android signing
+*.jks
+*.keystore
+!debug.keystore
+
+# iOS / Xcode
+/ios/Pods/
+/ios/build/
+/ios/DerivedData/
+**/xcuserdata/
+*.xcuserstate
+*.xcuserdata
+*.xccheckout
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+/ios/.xcode.env.local
+
+# CocoaPods / Ruby
+/ios/vendor/bundle/
+
+.env*
+!.env.example
+
+*.tsbuildinfo
+android/build
+android/app/.gradle
+android/app/build
+.eslintcache
